@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📰 Smart News Digest
+# Smart News Digest
 
 ### AI-Powered News Summarization & Intelligent Content Delivery
 
@@ -40,7 +40,35 @@ and provides both text and audio-based consumption.
 
 ---
 
-## 🧠 Overview
+## Contents
+
+- [Overview](#overview)
+- [The Problem](#the-problem)
+- [The Solution](#the-solution)
+- [Key Features](#key-features)
+- [System Architecture](#system-architecture)
+- [Processing Pipeline](#processing-pipeline)
+- [Backend API](#backend-api)
+- [NLP Layer](#nlp-layer)
+- [Audio Delivery](#audio-delivery)
+- [Frontend](#frontend)
+- [Frontend Capabilities](#frontend-capabilities)
+- [Project Structure](#project-structure)
+- [Technology Stack](#technology-stack)
+- [Getting Started](#getting-started)
+- [Backend Setup](#backend-setup)
+- [Frontend Setup](#frontend-setup)
+- [Development Architecture](#development-architecture)
+- [Development Scripts](#development-scripts)
+- [Security](#security)
+- [Current Status](#current-status)
+- [Roadmap](#roadmap)
+- [Future Vision](#future-vision)
+- [Design Principles](#design-principles)
+- [Why Smart News Digest?](#why-smart-news-digest)
+- [Author](#author)
+
+## Overview
 
 **Smart News Digest** is a full-stack application designed to reduce the
 amount of time users spend consuming large volumes of online news.
@@ -75,7 +103,7 @@ TypeScript frontend**.
 
 ---
 
-## 🎯 The Problem
+## The Problem
 
 The modern news ecosystem produces an enormous amount of information every
 day.
@@ -102,7 +130,7 @@ categorization, and multi-format delivery**.
 
 ---
 
-## 💡 The Solution
+## The Solution
 
 The system converts raw news into a more digestible format.
 
@@ -152,14 +180,14 @@ The system converts raw news into a more digestible format.
 
 ---
 
-# ✨ Key Features
+## Key Features
 
 <table>
 <tr>
 
 <td width="50%" valign="top">
 
-## 📰 News Aggregation
+### News Aggregation
 
 The backend can fetch and process news from configured online news sources
 through an API-based news service.
@@ -168,7 +196,7 @@ through an API-based news service.
 
 <td width="50%" valign="top">
 
-## 🧠 NLP Summarization
+### NLP Summarization
 
 Long-form news content can be transformed into concise summaries through
 the NLP processing pipeline.
@@ -183,7 +211,7 @@ The backend exposes a dedicated summarization API.
 
 <td width="50%" valign="top">
 
-## 🏷️ News Categorization
+### News Categorization
 
 News can be organized into predefined categories, making it easier to focus
 on specific domains and topics.
@@ -192,7 +220,7 @@ on specific domains and topics.
 
 <td width="50%" valign="top">
 
-## 🔊 Audio News
+### Audio News
 
 Summarized content can be converted into audio and served as an MP3 response,
 allowing users to consume news without continuously reading the screen.
@@ -205,7 +233,7 @@ allowing users to consume news without continuously reading the screen.
 
 <td width="50%" valign="top">
 
-## ⚡ FastAPI Backend
+### FastAPI Backend
 
 A dedicated FastAPI service exposes endpoints for:
 
@@ -218,7 +246,7 @@ A dedicated FastAPI service exposes endpoints for:
 
 <td width="50%" valign="top">
 
-## 💻 Modern Web Frontend
+### Modern Web Frontend
 
 The frontend uses:
 
@@ -238,7 +266,7 @@ The frontend uses:
 
 ---
 
-# 🏗️ System Architecture
+## System Architecture
 
 <div align="center">
 
@@ -285,7 +313,7 @@ The frontend uses:
 
 ---
 
-# 🔄 Processing Pipeline
+## Processing Pipeline
 
 The backend is organized around separate services for different processing
 responsibilities.
@@ -330,7 +358,7 @@ The backend contains dedicated `news_service.py`, `nlp_pipeline.py`, and
 
 ---
 
-# 🌐 Backend API
+## Backend API
 
 The FastAPI backend currently exposes the following core endpoints.
 
@@ -344,7 +372,7 @@ The FastAPI backend currently exposes the following core endpoints.
 
 ---
 
-## `GET /news`
+### `GET /news`
 
 Fetches news through the configured news service and returns processed
 articles.
@@ -363,7 +391,7 @@ Response structure:
 
 ---
 
-## `POST /summarize`
+### `POST /summarize`
 
 Accepts text and an optional sentence count.
 
@@ -389,7 +417,7 @@ The current API defines a `SummarizeRequest` model with `text` and
 
 ---
 
-## `GET /categories`
+### `GET /categories`
 
 Returns the categories configured by the NLP pipeline.
 
@@ -407,7 +435,7 @@ Example response:
 
 ---
 
-## `GET /audio`
+### `GET /audio`
 
 Generates audio for a supplied article identifier and text.
 
@@ -419,7 +447,7 @@ The generated response is served as an MP3 file.
 
 ---
 
-# 🧠 NLP Layer
+## NLP Layer
 
 The NLP subsystem is responsible for transforming article content into a
 more digestible form.
@@ -455,7 +483,7 @@ summarization and categorization functionality.
 
 ---
 
-# 🔊 Audio Delivery
+## Audio Delivery
 
 Smart News Digest supports audio-based consumption of processed news.
 
@@ -480,7 +508,7 @@ served by the `/audio` endpoint.
 
 ---
 
-# 💻 Frontend
+## Frontend
 
 The frontend is a modern React application written in TypeScript.
 
@@ -512,7 +540,7 @@ React
 
 ---
 
-# 🎨 Frontend Capabilities
+## Frontend Capabilities
 
 The frontend dependency stack provides a foundation for a rich news
 experience including:
@@ -533,7 +561,7 @@ that Supabase-related integration is part of the frontend project structure.
 
 ---
 
-# 📂 Project Structure
+## Project Structure
 
 ```text
 Smart-news-Digest/
@@ -592,7 +620,7 @@ frontend, and audio-cache areas.
 
 ---
 
-# 🛠️ Technology Stack
+## Technology Stack
 
 <table>
 <tr>
@@ -692,9 +720,9 @@ current repository rather than inferred from the old README.
 
 ---
 
-# 🚀 Getting Started
+## Getting Started
 
-## Prerequisites
+### Prerequisites
 
 Make sure you have:
 
@@ -706,7 +734,7 @@ Make sure you have:
 
 ---
 
-## 1. Clone the repository
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/i-am-abhinash/Smart-news-Digest.git
@@ -715,15 +743,15 @@ cd Smart-news-Digest
 
 ---
 
-# 🐍 Backend Setup
+## Backend Setup
 
-## 2. Enter the backend directory
+### 2. Enter the backend directory
 
 ```bash
 cd backend
 ```
 
-## 3. Install Python dependencies
+### 3. Install Python dependencies
 
 ```bash
 pip install -r requirements.txt
@@ -732,14 +760,14 @@ pip install -r requirements.txt
 The backend has its own `requirements.txt`, rather than the root-level
 dependency file referenced by the old README. 
 
-## 4. Configure the News API
+### 4. Configure the News API
 
 Configure the required API key through the backend configuration/environment
 setup.
 
 > ⚠️ Never commit real API keys or other secrets to GitHub.
 
-## 5. Start the FastAPI server
+### 5. Start the FastAPI server
 
 ```bash
 uvicorn main:app --reload --port 8012
@@ -749,7 +777,7 @@ The FastAPI application is defined in `backend/main.py`.
 
 ---
 
-# ⚛️ Frontend Setup
+## Frontend Setup
 
 Open a second terminal.
 
@@ -774,7 +802,7 @@ and test scripts.
 
 ---
 
-# 🔗 Development Architecture
+## Development Architecture
 
 When running locally:
 
@@ -805,7 +833,7 @@ When running locally:
 
 ---
 
-# 🧪 Development Scripts
+## Development Scripts
 
 The frontend currently provides:
 
@@ -844,7 +872,7 @@ These scripts are defined directly in the current frontend `package.json`.
 
 ---
 
-# 🔐 Security
+## Security
 
 Because Smart News Digest consumes external APIs and contains environment
 configuration, keep secrets outside source control.
@@ -871,11 +899,11 @@ repository publicly.
 
 ---
 
-# 🚧 Current Status
+## Current Status
 
 <div align="center">
 
-### 🟡 Phase 1 — Active Development
+### Phase 1 — Active Development
 
 </div>
 
@@ -900,9 +928,9 @@ claiming a finished production platform.
 
 ---
 
-# 🔮 Roadmap
+## Roadmap
 
-## 📰 News Intelligence
+### News Intelligence
 
 - [ ] Expand news-source coverage
 - [ ] Improve source reliability scoring
@@ -910,7 +938,7 @@ claiming a finished production platform.
 - [ ] Better topic classification
 - [ ] Trending-topic detection
 
-## 🧠 NLP
+### NLP
 
 - [ ] More advanced summarization
 - [ ] Adjustable summary length
@@ -919,7 +947,7 @@ claiming a finished production platform.
 - [ ] Sentiment analysis
 - [ ] Improved category classification
 
-## 🎯 Personalization
+### Personalization
 
 - [ ] User-selected interests
 - [ ] Personalized news feeds
@@ -927,14 +955,14 @@ claiming a finished production platform.
 - [ ] Recommendation engine
 - [ ] Topic preferences
 
-## 🔊 Accessibility
+### Accessibility
 
 - [ ] Improved text-to-speech controls
 - [ ] Multiple voice options
 - [ ] Multi-language support
 - [ ] Better accessibility controls
 
-## 🌐 Platform
+### Platform
 
 - [ ] Production deployment
 - [ ] Authentication
@@ -945,7 +973,7 @@ claiming a finished production platform.
 
 ---
 
-# 📈 Future Vision
+## Future Vision
 
 The long-term goal is to evolve Smart News Digest from a simple news
 summarization application into an **intelligent information-delivery
@@ -995,7 +1023,7 @@ user's ability to explore the original information.
 
 ---
 
-# 🧩 Design Principles
+## Design Principles
 
 ### 1. Summarize, Don't Overload
 
@@ -1023,7 +1051,7 @@ news experiences.
 
 ---
 
-# 🌟 Why Smart News Digest?
+## Why Smart News Digest?
 
 The project is built around a simple transformation:
 
@@ -1039,7 +1067,7 @@ categorized, and accessible content.
 
 ---
 
-# 👨‍💻 Author
+## Author
 
 <div align="center">
 
@@ -1063,7 +1091,7 @@ categorized, and accessible content.
 
 <div align="center">
 
-### 📰 Smart News Digest
+### Smart News Digest
 
 **Collect · Understand · Summarize · Categorize · Deliver**
 
