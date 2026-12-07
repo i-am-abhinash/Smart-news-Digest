@@ -1,6 +1,15 @@
+# Smart News Digest
+
+<p align="center">
+  <img src="./docs/readme-hero.svg" width="100%" alt="Smart News Digest — News intelligence, summarization &amp; audio" />
+</p>
+
+<p align="center">
+  <a href="#overview">Overview</a> &nbsp;·&nbsp; <a href="#key-features">Key Features</a> &nbsp;·&nbsp; <a href="#system-architecture">System Architecture</a> &nbsp;·&nbsp; <a href="#frontend-capabilities">Frontend Capabilities</a> &nbsp;·&nbsp; <a href="#project-structure">Project Structure</a> &nbsp;·&nbsp; <a href="#technology-stack">Technology Stack</a>
+</p>
+
 <div align="center">
 
-# Smart News Digest
 
 ### AI-Powered News Summarization & Intelligent Content Delivery
 
